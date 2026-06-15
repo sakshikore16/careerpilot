@@ -45,7 +45,7 @@ Render is a robust, developer-friendly cloud provider perfect for Node.js Expres
    Under the **Environment** tab, click **Add Environment Variable** and define:
    * `NODE_ENV`: `production`
    * `PORT`: `10000` (Render binds this port automatically)
-   * `MONGO_URI`: *Your MongoDB Atlas connection string*
+   * `MONGODB_URI`: *Your MongoDB Atlas connection string*
    * `JWT_SECRET`: *A secure random key to sign auth tokens*
    * `GEMINI_API_KEY`: *Your Google AI Studio API key*
    * *(Optional)* `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET`: *If saving uploads to Cloudinary*
